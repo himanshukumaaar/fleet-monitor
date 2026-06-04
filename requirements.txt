@@ -1,0 +1,5 @@
+httplib.h==0.18.0
+https://raw.githubusercontent.com/yhirose/cpp-httplib/v0.18.0/httplib.h
+
+nlohmann/json.hpp==3.11.3
+https://raw.githubusercontent.com/nlohmann/json/v3.11.3/single_include/nlohmann/json.hpp
